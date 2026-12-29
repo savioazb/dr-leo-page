@@ -80,7 +80,7 @@ export function registro(): string {
 /** Link do WhatsApp, ou null se ainda não houver número (o botão deve ser escondido) */
 export function linkWhatsapp(): string | null {
   if (!site.whatsapp) return null;
-  const texto = encodeURIComponent("Olá! Gostaria de agendar uma consulta com o Dr. Leonardo Marcolino Ayres.");
+  const texto = encodeURIComponent("Olá! Gostaria de marcar uma consulta com o Dr. Leonardo Marcolino Ayres.");
   return `https://wa.me/${site.whatsapp}?text=${texto}`;
 }
 
